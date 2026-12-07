@@ -1,0 +1,8 @@
+@media (max-width: 640px) {
+  .card__head { flex-direction: column; align-items: flex-start; gap: 16px; }
+  .card__photo { width: 100px; height: 100px; font-size: 34px; }
+  .card__name { font-size: 30px; overflow-wrap: anywhere; }
+  .site-header__inner { height: auto; padding-top: 16px; padding-bottom: 16px; flex-wrap: wrap; gap: 12px; }
+  .site-nav { flex-wrap: wrap; }
+  .site-nav a { padding: 6px 10px; }
+}
