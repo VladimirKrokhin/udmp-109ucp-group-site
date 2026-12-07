@@ -24,6 +24,13 @@ window.GROUP_ROSTER = [
     role: "Fullstack-разработчик",
     tag: "Python · JavaScript · Git",
     photo: ""
+  },
+  {
+    slug: "shepotko",
+    name: "Шепотько Матвей",
+    role: "FP&A · Data Science",
+    tag: "Финансовые модели · Анализ данных",
+    photo: ""
   }
 ];
 
