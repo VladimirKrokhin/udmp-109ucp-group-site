@@ -24,6 +24,13 @@ window.GROUP_ROSTER = [
     role: "Fullstack-разработчик",
     tag: "Python · JavaScript · Git",
     photo: ""
+  },
+  {
+    slug: "glazov",
+    name: "Глазов Вадим Викторович",
+    role: "Студент магистратуры",
+    tag: "HTML · CSS · JavaScript · Git",
+    photo: ""
   }
 ];
 
