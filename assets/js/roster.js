@@ -26,6 +26,13 @@ window.GROUP_ROSTER = [
     photo: ""
   },
   {
+    slug: "glazov",
+    name: "Глазов Вадим Викторович",
+    role: "Студент магистратуры",
+    tag: "HTML · CSS · JavaScript · Git",
+    photo: ""
+  },
+  {
     slug: "shepotko",
     name: "Шепотько Матвей",
     role: "FP&A · Data Science",
