@@ -1,0 +1,35 @@
+/* Личный сайт. Стили ограничены его контейнером. */
+.personal-site { max-width: 980px; margin: 30px auto; padding: 0 32px; color: #26312f; font: 17px/1.7 Arial, sans-serif; }
+.personal-site header { display: flex; justify-content: space-between; align-items: center; gap: 20px; padding: 15px 0 22px; border-bottom: 1px solid #bfcac5; }
+.personal-site .name { color: #26312f; font-size: 19px; font-weight: bold; text-decoration: none; }
+.personal-site nav { display: flex; gap: 24px; flex-wrap: wrap; }
+.personal-site a { color: #2b6657; text-underline-offset: 4px; }
+.personal-site nav a { text-decoration: none; }
+.personal-site nav a[aria-current="page"] { border-bottom: 2px solid #2b6657; }
+.personal-site a:focus-visible { outline: 3px solid #a96b25; outline-offset: 4px; }
+.personal-site .personal-content { padding: 38px 0; min-height: 480px; }
+.personal-site h1 { font: normal 40px/1.18 Georgia, serif; margin: 0 0 24px; letter-spacing: normal; color: #223e34; }
+.personal-site h2 { font-size: 22px; line-height: 1.4; margin: 30px 0 14px; }
+.personal-site p { margin: 13px 0; }
+.personal-site .portrait-layout { display: grid; grid-template-columns: 1fr 320px; gap: 44px; align-items: start; }
+.personal-site .portrait { display: block; width: 100%; height: 415px; object-fit: cover; object-position: 65% 50%; border: 1px solid #c5ceca; }
+.personal-site .caption { font-size: 14px; color: #586960; margin-top: 8px; }
+.personal-site .lead { font-size: 20px; line-height: 1.6; color: inherit; }
+.personal-site .links { display: flex; flex-wrap: wrap; gap: 24px; margin-top: 28px; }
+.personal-site .facts { display: block; margin-top: 28px; border-top: 1px solid #bfcac5; padding-top: 15px; color: #52645b; }
+.personal-site table { border-collapse: collapse; width: 100%; margin: 22px 0; background: #fafbfa; }
+.personal-site th, .personal-site td { padding: 14px; text-align: left; vertical-align: top; border: 1px solid #c9d2cc; }
+.personal-site th { background: #e3ebe6; }
+.personal-site li { margin: 9px 0; }
+.personal-site .hobby { border-bottom: 1px solid #ccd5cf; padding-bottom: 18px; }
+.personal-site .personal-footer { border-top: 1px solid #bfcac5; color: #586960; padding: 18px 0; font-size: 14px; }
+@media (max-width: 700px) {
+  .personal-site { margin: 10px auto; padding: 0 20px; }
+  .personal-site header { align-items: flex-start; flex-direction: column; }
+  .personal-site nav { gap: 20px; }
+  .personal-site .portrait-layout { grid-template-columns: 1fr; gap: 28px; }
+  .personal-site .portrait { max-width: 380px; height: auto; }
+  .personal-site h1 { font-size: 34px; }
+  .personal-site .personal-content { padding-top: 28px; }
+  .personal-site .table-wrap { overflow-x: auto; }
+}

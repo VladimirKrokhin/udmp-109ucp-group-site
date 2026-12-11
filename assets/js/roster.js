@@ -38,6 +38,13 @@ window.GROUP_ROSTER = [
     role: "FP&A · Data Science",
     tag: "Финансовые модели · Анализ данных",
     photo: ""
+  },
+  {
+    slug: "svidlov",
+    name: "Свидлов Дмитрий",
+    role: "Python-разработчик",
+    tag: "Python · Прикладная информатика",
+    photo: "team/svidlov/images/dmitriy.png"
   }
 ];
 
