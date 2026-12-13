@@ -45,6 +45,13 @@ window.GROUP_ROSTER = [
     role: "Python-разработчик",
     tag: "Python · Прикладная информатика",
     photo: "team/svidlov/images/dmitriy.png"
+  },
+  {
+    slug: "kurochka",
+    name: "Курочка Никита",
+    role: "Старший системный инженер",
+    tag: "Python · Linux · Мониторинг",
+    photo: ""
   }
 ];
 
