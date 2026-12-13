@@ -53,6 +53,13 @@ window.GROUP_ROSTER = [
     role: "Фронтенд-разработчик",
     tag: "VДМП-101уцп · React · TypeScript · Go",
     photo: ""
+  },
+  {
+    slug: "kurochka",
+    name: "Курочка Никита",
+    role: "Старший системный инженер",
+    tag: "Python · Linux · Мониторинг",
+    photo: ""
   }
 ];
 
