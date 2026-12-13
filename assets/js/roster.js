@@ -47,6 +47,14 @@ window.GROUP_ROSTER = [
     photo: "team/svidlov/images/dmitriy.png"
   },
   {
+    slug: "bronivets",
+    page: "team/bronivets/index.html",
+    name: "Бронивец Никита Сергеевич",
+    role: "Фронтенд-разработчик",
+    tag: "VДМП-101уцп · React · TypeScript · Go",
+    photo: ""
+  },
+  {
     slug: "kurochka",
     name: "Курочка Никита",
     role: "Старший системный инженер",
@@ -101,7 +109,7 @@ window.GROUP_ROSTER = [
           '<h3 class="member__name">' + esc(student.name) + "</h3>" +
           '<p class="member__role">' + esc(student.role || "") + "</p>" +
           (student.tag ? '<p class="member__tag">' + esc(student.tag) + "</p>" : "") +
-          '<a class="member__link" href="' + esc(root + "team/" + student.slug + "/") +
+          '<a class="member__link" href="' + esc(root + (student.page || "team/" + student.slug + "/")) +
           '">Карточка →</a>' +
           "</article>";
       }).join("");
